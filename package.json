@@ -1,0 +1,25 @@
+{
+  "name": "backenddev",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Saurav Joshi",
+  "type": "commonjs",
+  "main": "index.js",
+  "keywords": [
+    "backend",
+    "nodejs",
+    "express",
+    "api"
+  ],
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "build": "echo \"No build step defined\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  }
+}
